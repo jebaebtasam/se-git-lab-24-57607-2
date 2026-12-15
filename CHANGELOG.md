@@ -1,1 +1,2 @@
 - T-01: Added register and login for delivery man
+- T-02: Added availability status toggle for delivery man

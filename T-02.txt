@@ -1,0 +1,10 @@
+Card Serial: T-02
+
+User Story:
+As a Delivery Man
+I want to toggle my active availability status (On/Off)
+So that I can control when I am ready to accept delivery jobs
+
+Acceptance Criteria:
+1. Setting status to On allows incoming requests
+2. Setting status to Off stops new requests
