@@ -1,0 +1,10 @@
+Card Serial: T-01
+
+User Story:
+As a Delivery Man
+I want to register an account and log in
+So that I can securely access the platform and receive delivery jobs
+
+Acceptance Criteria:
+1. Required identification and vehicle details are validated
+2. Successful login opens the driver dashboard
